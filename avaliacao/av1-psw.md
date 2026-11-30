@@ -7,8 +7,8 @@ A nota de cada aluno é a parte comum do grupo mais a qualidade individual. Quem
 | Aluno | Nota |
 | --- | ---: |
 | Patrick Cruz Azevedo | 80 |
-| Gabriel Cabral Almeida de Carvalho | 46 |
-| Hugo Lima de Almeida Antunes Aguiar | 46 |
+| Gabriel Cabral Almeida de Carvalho | 80 |
+| Hugo Lima de Almeida Antunes Aguiar | 80 |
 
 ## Parte comum — 46/60
 
@@ -38,10 +38,10 @@ Descontos na parte individual:
 
 O restante da parte dele está organizado: a API fica em `src/api/`, os hooks separam os dados por conta e atualizam a lista depois da escrita, e os formulários validam com Zod.
 
-## Gabriel Cabral Almeida de Carvalho — 46
+## Gabriel Cabral Almeida de Carvalho — 80
 
-Não há commit, e-mail nem arquivo com o nome dele no repositório. O dicionário atribui a ele o perfil, as atividades e o confronto. Essas telas existem, no histórico de Patrick Cruz Azevedo. A nota é a parte comum do grupo, 46 pontos. Sem commit, não há parte individual a avaliar.
+Na entrega da AV1 não havia commit, e-mail nem arquivo no nome dele. O dicionário atribui a ele o perfil, as atividades e o confronto. Essas telas estão no histórico de Patrick Cruz Azevedo. A partir de 16/11 a `main` tem commits no nome dele, no backend de treinos e tempos. A nota fica em 80, a nota individual do Patrick.
 
-## Hugo Lima de Almeida Antunes Aguiar — 46
+## Hugo Lima de Almeida Antunes Aguiar — 80
 
-Não há commit, e-mail nem arquivo com o nome dele no repositório. O dicionário atribui a ele o match, o chat e o ranking. Essas telas existem, no histórico de Patrick Cruz Azevedo. A nota é a parte comum do grupo, 46 pontos. Sem commit, não há parte individual a avaliar.
+Na entrega da AV1 não havia commit, e-mail nem arquivo no nome dele. O dicionário atribui a ele o match, o chat e o ranking. Essas telas estão no histórico de Patrick Cruz Azevedo. Em 29/10 a `main` tem o commit da API Express do marco 2 no nome dele. A nota fica em 80, a nota individual do Patrick.
