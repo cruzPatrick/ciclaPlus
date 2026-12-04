@@ -180,6 +180,6 @@ O termo também deve identificar versão, manual, arquivos finais, responsáveis
 - [Plano v7](https://github.com/cruzPatrick/ciclaPlus/blob/63bcdcfd14522e3c36ce6dc89c1da00b6f6c4367/docs/plano-de-projetoV7.md), [Dicionário](https://github.com/cruzPatrick/ciclaPlus/blob/63bcdcfd14522e3c36ce6dc89c1da00b6f6c4367/docs/dicionario-eap.md) e [changelog](https://github.com/cruzPatrick/ciclaPlus/blob/63bcdcfd14522e3c36ce6dc89c1da00b6f6c4367/mudancas/changelog.md). O changelog não registra o PR #5; a evidência está no histórico e nos testes.
 - [Regras de treino](https://github.com/cruzPatrick/ciclaPlus/blob/63bcdcfd14522e3c36ce6dc89c1da00b6f6c4367/backend/controllers/treinosController.js) e [regras de tempo](https://github.com/cruzPatrick/ciclaPlus/blob/63bcdcfd14522e3c36ce6dc89c1da00b6f6c4367/backend/controllers/temposController.js).
 - [Aula de transição e encerramento](https://www.youtube.com/watch?v=snUWzJQxTUk), especialmente 24:56–25:21 (relatório final), 30:40–30:57 (campo de assinatura), 33:43–35:04 (documentos vivos e linha de base) e 38:11–38:18 (SR4).
-- [SR1 e registro de envio pelo Teams](https://github.com/cruzPatrick/ciclaPlus/commit/e357fee89a0d6059e35a7eb359956383210a89c1).
+- [SR1 e registro de envio pelo Teams](status-report-1.md).
 
 **Arquivos que acompanham:** verificacao-eap.md detalha os 37 critérios. A pasta evidencias/atualizacao-2026-12-01 reúne os testes e capturas de 01/12. O arquivo evidencias/github-consulta-2026-12-03.json registra a consulta final e o relato da GPTI.
