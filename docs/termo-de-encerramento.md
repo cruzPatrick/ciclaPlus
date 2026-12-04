@@ -43,7 +43,7 @@ O quadro reúne os **29 pacotes pendentes** no SR4. Os IDs identificam os crité
 
 A versão avaliada é a entrega final da PSW. A GPTI recomenda **manter o aceite integral pendente** até o professor decidir sobre os critérios acima. Para cada item cuja retirada de escopo for aprovada, registrar o ID, a justificativa, a decisão e a data em solicitação de mudança. Os demais itens continuam na linha de base com o resultado da verificação. A GPTI conclui os registros e o arquivo que estão sob sua responsabilidade.
 
-As mudanças **M01** (GPS e mapa externo), **M02** (extras de relacionamento), **M03** (reprogramação de M2 para 24/11) e **M04** (extras de perfil e exclusão de conta) seguem sem decisão registrada. O impacto em horas segue indisponível. Para decidir sobre os extras e a reprogramação, consultar o [SR4 que acompanha este termo](../status-report-4-revisado/status-report-4.md).
+As mudanças **M01** (GPS e mapa externo), **M02** (extras de relacionamento), **M03** (reprogramação de M2 para 24/11) e **M04** (extras de perfil e exclusão de conta) seguem sem decisão registrada. O impacto em horas segue indisponível. Para decidir sobre os extras e a reprogramação, consultar o [SR4 que acompanha este termo](status-report-4.md).
 
 <!-- pagina -->
 
