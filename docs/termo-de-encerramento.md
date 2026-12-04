@@ -27,7 +27,7 @@ A GPTI informou a aprovação do escopo de M2, que ainda aparece como extensão 
 
 ## 3. Pendências da EAP para decisão
 
-O quadro reúne os **29 pacotes pendentes** no SR4. Os IDs identificam os critérios que o professor pode consultar na [matriz de verificação da EAP](../status-report-4-revisado/verificacao-eap.md). Um mesmo problema pode afetar mais de um pacote. [Dicionário da EAP](https://github.com/cruzPatrick/ciclaPlus/blob/63bcdcfd14522e3c36ce6dc89c1da00b6f6c4367/docs/dicionario-eap.md)
+O quadro reúne os **29 pacotes pendentes** no SR4. Os IDs identificam os critérios que o professor pode consultar na matriz de verificação da EAP. Um mesmo problema pode afetar mais de um pacote. [Dicionário da EAP](https://github.com/cruzPatrick/ciclaPlus/blob/63bcdcfd14522e3c36ce6dc89c1da00b6f6c4367/docs/dicionario-eap.md)
 
 | Grupo da EAP | Falhou | Não demonstrado | O que ficou pendente na entrega |
 |---|---|---|---|
