@@ -1,21 +1,22 @@
-# AV2 de GPTI — Status Reports 1 a 3
+# AV2 de GPTI
 
 Repositório: https://github.com/cruzPatrick/ciclaPlus
 
-A nota abaixo é dos três relatórios. O termo de encerramento é a entrega de 07/12 e entra na soma depois. A nota é do grupo.
+A nota abaixo soma os três relatórios e o termo de encerramento. A nota é do grupo.
 
-| Aluno | Nota destes três relatórios |
+| Aluno | Nota |
 | --- | ---: |
-| Bernardo Dias Borio | 70/75 |
-| Daniel Dezerto Rimes | 70/75 |
-| Rafael Duarte Yahata | 70/75 |
-| Rafael Voigt Villas Boas | 70/75 |
+| Bernardo Dias Borio | 87/100 |
+| Daniel Dezerto Rimes | 87/100 |
+| Rafael Duarte Yahata | 87/100 |
+| Rafael Voigt Villas Boas | 87/100 |
 
 | Relatório | Arquivo | Nota |
 | --- | --- | ---: |
 | Status Report 1 | `docs/status-report-1.md` | 24/25 |
 | Status Report 2 | `docs/status-report-2.md` | 23/25 |
 | Status Report 3 | `docs/status-report-3.md` | 23/25 |
+| Termo de encerramento | `docs/termo-de-encerramento.md` | 17/25 |
 
 ## Status Report 1 — 24/25
 
@@ -29,6 +30,12 @@ Data de status 30/10/2026, período de 11/10 a 30/10. Escopo atualizado, cronogr
 
 Data de status 16/11/2026. Atualiza escopo, qualidade, cronograma, valor agregado, caminho crítico e capacidade. Traz a situação de cada parte, cada linha do plano de comunicação com a evidência, e riscos com ocorrência, resposta e reserva. Os dois pontos ficam em evidência que o relatório marca como não disponível e não substitui por outra prova.
 
-## Encerramento
+## Termo de encerramento — 17/25
 
-O link do Teams aponta a pasta `docs` na `main`. O termo lido é `docs/termo-de-encerramento.md`. A nota desse documento não entra aqui.
+O arquivo está em `docs/termo-de-encerramento.md`, na `main`.
+
+São 5 pontos do termo de abertura, 4 das seis áreas, 0 do que ficou de fora, 3 de desempenho e arquivo e 5 de lições.
+
+A seção 1 compara o planejado com o entregue. A seção 2 traz escopo, qualidade, prazo e custo com os números e a causa. A seção 4 traz três lições com o fato e o uso no próximo projeto. A seção 5 tem a frase "Assine aqui para autorizar o encerramento do projeto" e a linha de assinatura, em branco.
+
+Dois pontos ficam na seção 2 e na seção 4. A cadência de reuniões ficou sem comprovação completa, e três riscos seguem abertos: RT04, RG02 e RG04. Os quatro pontos do que ficou de fora saem porque as mudanças M01, M02, M03 e M04 seguem sem decisão, e os 29 pacotes pendentes continuam na linha de base. Os dois pontos de desempenho ficam no custo real, que segue sem apuração completa, e nos Status Reports 2 e 3, que o próprio termo diz ausentes da `main` na consulta de 03/12.
